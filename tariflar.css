@@ -1,0 +1,37 @@
+.pricing{background:#f3f5fa;color:#17243b}
+.pricing header{background:#fff;border-color:#e1e6ef}
+.pricing .topbar nav a[aria-current],.pricing .topbar nav a:hover{background:#e7ebff}
+.pricing .tariff-page{padding-top:clamp(29px,6vw,64px)}
+.pricing h1,.pricing .tariff-intro{text-align:center;margin-inline:auto}
+.pricing .tariff-intro{color:#4b5871}
+.pricing .billing{width:max-content;margin:26px auto 23px}
+.pricing .billing legend{text-align:center;color:#3d4962}
+.pricing .billing label{background:#fff;border-color:#dce2f0}
+.pricing .billing label:has(:checked){background:#dfe6ff;border-color:#9ba9eb}
+.plan-grid{gap:18px}
+.pricing .plan{border-radius:24px;padding:clamp(20px,4vw,32px);color:#17243b;background:#fff;border-color:#dce2f0}
+.pricing .plan-pro{background:linear-gradient(145deg,#25356a,#102143);border-color:#25356a;color:#fff}
+.pricing .plan-pro p,.pricing .plan-pro li{color:#ebefff}
+.pricing .plan h2{display:flex;align-items:center;gap:10px;font-size:31px}
+.crown{font-size:25px}
+.pricing .plan-price{margin-top:24px}
+.pricing .plan ul{border-top:1px solid #9ba9bd55;margin:21px 0 0;padding:16px 0 0 20px;line-height:1.65}
+.pricing .credits{margin-top:20px;background:#fff;border-color:#dce2f0;border-radius:20px}
+.plan-help{margin-top:28px}
+.plan-help h2{font-size:clamp(22px,3.5vw,32px);margin-bottom:12px}
+.plan-help details{padding:13px 16px;border:1px solid #dce2f0;background:#fff;border-radius:10px;color:#263651}
+.plan-help summary{font-weight:700;font-size:16px}
+.pricing .price-notice{background:#e7ebf5;color:#303f5b}
+.pricing .plan{position:relative;display:flex;flex-direction:column}
+.plan-select{margin-top:20px;background:#e7ebff;color:#17243b}
+.plan-select:hover{background:#dfe6ff}
+.plan-pro .plan-select{background:#fff;color:#17243b}
+.plan-pro .plan-select:hover{background:#ebefff}
+.plan-select::after{content:"";position:absolute;inset:0;border-radius:24px}
+.checkout{border:1px solid #dce2f0;border-radius:20px;width:min(460px,calc(100% - 28px));padding:25px;color:#17243b}
+.checkout::backdrop{background:#10214399}
+.checkout h2{font-size:26px;padding-right:50px}
+.checkout h3{margin:18px 0 8px}
+.checkout p{line-height:1.5}
+.checkout-close{position:absolute;right:12px;top:12px;min-height:40px;padding:3px 12px;font-size:22px}
+.checkout-total{display:flex;justify-content:space-between;gap:12px;margin-top:15px;padding:12px;background:#e7ebff;border-radius:10px}

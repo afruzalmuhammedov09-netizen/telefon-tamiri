@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Telefon holatini tekshirish uchun Plus, Pro va kredit tariflari.">
+<title>Tariflar · Telefon ta’miri</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tariflar.css">
+<script defer src="tariflar.js"></script>
+
+</head>
+<body class="pricing">
+<header><div class="topbar">
+<a class="brand" href="./"><span class="phone-icon" aria-hidden="true"></span>Telefon ta’miri</a>
+<nav aria-label="Sayt bo‘limlari">
+<a href="./">Bosh sahifa</a><a href="./#telefon-katalogi">Telefon katalogi</a><a href="./#tamir-narxlari">Ta’mir narxlari</a><a href="./#yaqin-ustaxonalar">Yaqin ustaxonalar</a><a href="tariflar.html" aria-current="page">Tariflar</a>
+<a href="https://telefon-tamiri.spicyjade4.chatgpt.site/baholash.html">Telefon baholash</a><a href="https://telefon-tamiri.spicyjade4.chatgpt.site/elonlar.html">Telefon e’lonlari</a><a href="https://telefon-tamiri.spicyjade4.chatgpt.site/profil.html">Profil</a></nav></div></header>
+<main class="tariff-page">
+<h1>O‘zingizga mos tarifni tanlang</h1>
+<p class="tariff-intro">Telefon holatini tekshirish uchun obuna yoki alohida kredit tanlang. Obunadagi tekshiruvlar tugasa, kredit orqali davom etish mumkin.</p>
+<fieldset class="billing">
+<legend>Obuna muddati</legend>
+<label><input type="radio" name="billing" value="monthly" checked><span>Oylik</span></label>
+<label><input type="radio" name="billing" value="yearly"><span>Yillik</span></label>
+</fieldset>
+<div class="price-grid plan-grid" aria-live="polite">
+<article class="price-card plan plan-plus">
+<h2>Plus</h2>
+<p>Vaqti-vaqti bilan telefon tekshiradiganlar uchun.</p>
+<p class="plan-price"><strong id="plus-price">35 000 so‘m</strong> <span data-period>/ oy</span></p>
+<ul><li>Haftasiga 2 ta tekshiruv</li><li>Limit tugasa, 50 kreditga yana 1 ta tekshiruv</li></ul>
+<button class="plan-select" type="button" data-plan="plus" aria-haspopup="dialog">Plus tarifini tanlash</button>
+</article>
+<article class="price-card plan plan-pro">
+<h2>Pro <span class="crown" aria-hidden="true">👑</span></h2>
+<p>Telefonlarni tez-tez tekshiradiganlar uchun.</p>
+<p class="plan-price"><strong id="pro-price">99 000 so‘m</strong> <span data-period>/ oy</span></p>
+<ul><li>Kuniga 1 ta tekshiruv</li><li>Kunlik limit tugasa, 50 kreditga yana 1 ta tekshiruv</li></ul>
+<button class="plan-select" type="button" data-plan="pro" aria-haspopup="dialog">Pro tarifini tanlash</button>
+</article>
+</div>
+<section class="price-card credits" aria-labelledby="credits-title">
+<h2 id="credits-title">Alohida kreditlar</h2>
+<p>1 ta telefon tekshiruvi uchun 50 kredit kerak. 50 kredit narxi 5 000 so‘m.</p>
+<label for="credits">Kredit miqdori</label>
+<input id="credits" type="number" min="50" max="5000" step="1" value="50" required inputmode="numeric" aria-describedby="credit-range">
+<p id="credit-range">50 dan 5 000 tagacha kredit tanlash mumkin.</p>
+<p class="price-total"><span>Jami narx</span><strong id="credit-total">5 000 so‘m</strong></p>
+<p id="credit-checks" role="status">1 ta tekshiruv</p>
+</section>
+<section class="plan-help" aria-labelledby="plan-help-title">
+<h2 id="plan-help-title">Tariflar qanday ishlaydi?</h2>
+<details><summary>Tekshiruv limiti qanday hisoblanadi?</summary><p>Plus haftasiga 2 ta tekshiruv beradi. Pro kuniga 1 ta tekshiruv beradi. Oylik va yillik variantlarda limit bir xil.</p></details>
+<details><summary>Limitim tugasa nima bo‘ladi?</summary><p>Har bir qo‘shimcha telefon tekshiruvi 50 kredit turadi. Kredit narxi oylik yoki yillik obuna tanloviga bog‘liq emas.</p></details>
+<details><summary>Kreditni qancha miqdorda olish mumkin?</summary><p>Kamida 50, ko‘pi bilan 5 000 kredit tanlanadi. Kalkulyator jami narxni va nechta to‘liq tekshiruvga yetishini ko‘rsatadi.</p></details>
+</section>
+<p class="price-notice">Obuna va kredit narxlarini hozir ko‘rish mumkin. To‘lov va obunani faollashtirish hali ulanmagan.</p>
+<dialog class="checkout" id="checkout" aria-labelledby="checkout-title">
+<form method="dialog">
+<button class="checkout-close secondary" aria-label="Yopish">×</button>
+</form>
+<h2 id="checkout-title">To‘lov</h2>
+<p id="checkout-selection"></p>
+<p class="checkout-total"><span>To‘lov summasi</span><strong id="checkout-total"></strong></p>
+<h3>Karta orqali to‘lov</h3>
+<p>To‘lov provayderi hali ulanmagan. Karta ma’lumotlari bu oynada kiritilmaydi.</p>
+</dialog>
+</main>
+</body>
+</html>

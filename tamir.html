@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Telefon modelini va muammosini tanlab, ta’mir variantini aniqlang.">
+<title>Telefon ta’miri</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+
+</head>
+<body>
+<header><div class="topbar"><a class="brand" href="./"><span class="phone-icon" aria-hidden="true"></span>Telefon ta’miri</a><nav aria-label="Sayt bo‘limlari"><a href="./">Bosh sahifa</a><a href="./#telefon-katalogi">Telefon katalogi</a><a href="#tamir-narxlari">Ta’mir narxlari</a><a href="./#yaqin-ustaxonalar">Yaqin ustaxonalar</a><a href="tariflar.html">Tariflar</a><a href="https://telefon-tamiri.spicyjade4.chatgpt.site/baholash.html">Telefon baholash</a><a href="https://telefon-tamiri.spicyjade4.chatgpt.site/elonlar.html">Telefon e’lonlari</a><a href="https://telefon-tamiri.spicyjade4.chatgpt.site/profil.html">Profil</a></nav></div></header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+ <div class="intro">
+  <h1 id="hero-title">Telefoningizga nima bo‘ldi?</h1>
+  <p>Model va muammoni tanlab, ta’mir narxini ko‘ring.</p>
+ </div>
+ <img src="telefon.webp" width="540" height="314" alt="Qora ekrani singan telefon">
+</section>
+<section class="card" aria-label="Ta’mir xizmatini tanlash">
+ <ol class="steps"><li aria-current="step">Telefon</li><li>Muammo</li><li>Narxlar</li></ol>
+ <form id="device">
+  <h2 tabindex="-1">Telefonni tanlang</h2>
+  <div class="fields">
+   <label>Brend<select id="brand" name="brand" required></select></label>
+   <label>Model<select id="model" name="model" required></select></label>
+   <label id="custom-brand-wrap" hidden>Brend nomi<input id="custom-brand" maxlength="60"></label>
+   <label id="custom-model-wrap" hidden>Model nomi<input id="custom-model" maxlength="60"></label>
+  </div>
+  <details><summary>Modelni qanday topaman?</summary><p>Telefon sozlamalarida «Telefon haqida» bo‘limini oching. Telefon yoqilmasa, modelini qutisidan yoki xarid hujjatidan qidiring.</p></details>
+  <button type="submit">Davom etish</button>
+ </form>
+ <form id="issue" hidden>
+  <h2 tabindex="-1">Muammoni tanlang</h2>
+  <p class="selected-device"></p>
+  <div class="fields">
+   <label>Kategoriya<select id="category" required></select></label>
+   <label>Belgi<select id="symptom" required disabled></select></label>
+   <label id="screen-wrap" hidden>Tasvir va sensor<select id="screen"></select></label>
+  </div>
+  <div class="actions"><button type="button" class="secondary" data-back="0">Orqaga</button><button type="submit">Narxlarni ko‘rish</button></div>
+ </form>
+ <section id="results" hidden>
+  <h2 tabindex="-1">Ta’mir variantlari</h2>
+  <p class="selected-device"></p>
+  <p id="selected-symptom"></p>
+  <ul id="options"></ul>
+  <p id="price-note">Bu model va muammo uchun tasdiqlangan ustaxona tarifi hali kiritilmagan.</p>
+<section id="price-comparison" class="guide" hidden aria-labelledby="prices-title">
+ <h2 id="prices-title">Original va analog narxlari</h2>
+ <p class="price-intro">Honor X7d · Ekran modulini almashtirish</p>
+ <p id="example-note" class="price-notice"><strong>Namuna katalogi.</strong> Quyidagi narx, muddat va kafolat misol uchun keltirilgan. Tasdiqlangan ustaxona takliflari hali yo‘q.</p>
+ <div class="price-grid" aria-describedby="example-note">
+  <article class="price-card">
+   <h3>Analog ekran</h3>
+   <dl><dt>Detal narxi</dt><dd>180 000 so‘m</dd><dt>Usta haqi</dt><dd>50 000 so‘m</dd><dt>Muddat</dt><dd>2 soat</dd><dt>Kafolat</dt><dd>30 kun</dd></dl>
+   <p class="price-total"><span>Jami</span><strong>230 000 so‘m</strong></p>
+  </article>
+  <article class="price-card">
+   <h3>Original ekran</h3>
+   <dl><dt>Detal narxi</dt><dd>350 000 so‘m</dd><dt>Usta haqi</dt><dd>50 000 so‘m</dd><dt>Muddat</dt><dd>2 soat</dd><dt>Kafolat</dt><dd>60 kun</dd></dl>
+   <p class="price-total"><span>Jami</span><strong>400 000 so‘m</strong></p>
+  </article>
+ </div>
+ <a class="price-link" href="./#yaqin-ustaxonalar">Yaqin ustaxonalarni ko‘rish</a>
+</section>
+  <div class="actions"><button type="button" class="secondary" data-back="1">Muammoni o‘zgartirish</button></div>
+ </section>
+</section>
+</main>
+</body>
+</html>
